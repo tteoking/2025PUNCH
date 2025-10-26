@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>P_EARTH</title>
+
+  <link rel="stylesheet" href="./style/style_E.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://use.typekit.net/hps5wsx.css">
+</head>
+<body>
+
+  <!-- 메인: 커버 + 아래로 빠르게 이탈하는 #CECECE 박스 -->
+  <section class="main">
+    <div class="blue-grow" aria-hidden="true"></div>
+
+    <div class="cover">
+      <img src="./asset/punch_sleeve_1.mp4" alt="커버 이미지" class="PUNCH_커버">
+    </div>
+  </section>
+
+  <!-- 랜덤 이동 원(메인 상단 ~ 콘텐츠 하단 + 화면 밖으로 이탈) -->
+  <div id="float-stage" class="float-stage" aria-hidden="true"></div>
+
+  <!-- 본문: 캔버스(이미지/포지셔닝 텍스트) + 일반 문단 -->
+  <section class="contents">
+    <!-- 1440×4912 기준 레이어: 텍스트와 겹치도록 absolute 배치 -->
+    <div class="canvas">
+      <!-- COLD -->
+      <img src="./asset/cold_c.svg"  alt="" class="item cold_c"  style="left:1.38889%;  top:2.34121%;">
+      <img src="./asset/cold_o.svg"  alt="" class="item cold_o"  style="left:16.18056%; top:14.47476%;">
+      <img src="./asset/cold_l.svg"  alt="" class="item cold_l"  style="left:1.38889%;  top:18.77036%;">
+      <img src="./asset/cold_d.svg"  alt="" class="item cold_d"  style="left:15.55556%; top:27.17834%;">
+
+      <!-- 비디오: 지구멍과 같은 위치(지구멍 아래 레이어) -->
+      <video class="item chain_point2"
+             src="./asset/chain_point2.mov"
+             playsinline muted autoplay loop preload="auto"
+             disablepictureinpicture></video>
+
+      <!-- 지구멍: 링크(_self) -->
+       <ul>
+      <li><a href="page_E2.html" target="_self" class="item 지구멍" aria-label="지구멍 링크">
+        <img src="./asset/지구멍.svg" alt="지구의 멍">
+      </a></li>
+      </ul>
+
+      <!-- CHAIN + SYSTE M -->
+      <img src="./asset/chain_c.svg" alt="" class="item chain_c" style="left:-1.38889%; top:34.05945%;">
+      <img src="./asset/chain_h.svg" alt="" class="item chain_h" style="left:17.08333%;  top:49.00244%;">
+      <img src="./asset/chain_a.svg" alt="" class="item chain_a" style="left:5.97222%;   top:55.82248%;">
+      <img src="./asset/chain_i.svg" alt="" class="item chain_i" style="left:17.98611%;  top:61.74674%;">
+      <img src="./asset/chain_n.svg" alt="" class="item chain_n" style="left:2.29167%;   top:73.96173%;">
+
+      <img src="./asset/chain_s.svg"  alt="" class="item chain_s"  style="left:82.56944%; top:38.70114%;">
+      <img src="./asset/chain_y.svg"  alt="" class="item chain_y"  style="left:71.25%;    top:50.61075%;">
+      <img src="./asset/chain_s2.svg" alt="" class="item chain_s2" style="left:63.75%;    top:60.60668%;">
+      <img src="./asset/chain_t.svg"  alt="" class="item chain_t"  style="left:43.33333%; top:69.74756%;">
+      <img src="./asset/chain_e.svg"  alt="" class="item chain_e"  style="left:61.80556%; top:73.96173%;">
+      <img src="./asset/chain_m.svg"  alt="" class="item chain_m"  style="left:43.33333%; top:89.98371%;">
+
+      <!-- 58×58px 원 5개 (multiply) -->
+      <div class="dot" style="left:59.23611%; top:1.93404%;"></div>
+      <div class="dot" style="left:62.5%;     top:0.75326%;"></div>
+      <div class="dot" style="left:86.73611%; top:13.29397%;"></div>
+      <div class="dot" style="left:33.125%;   top:70.84691%;"></div>
+      <div class="dot" style="left:69.79167%; top:97.86238%;"></div>
+
+      <!-- 포지셔닝 텍스트 -->
+      <div class="txt pstyle"  style="left:94.02778%; top:82.22720%;">365</div>
+      <div class="txt pstyle"  style="left:94.02778%; top:82.89902%;">24/7</div>
+
+      <div class="txt h1style" style="left:80.48611%; top:27.15798%;">that</div>
+
+      <div class="txt h1style"  style="left:51.73611%; top:75.46824%;">start</div>
+      <div class="txt h1style"  style="left:61.80556%; top:77.50407%;">with</div>
+
+      <div class="txt h1style" style="left:78.81944%; top:81.43322%;">.</div>
+      <div class="txt h1style" style="left:78.81944%; top:88.64007%;">.</div>
+      <div class="txt h1style" style="left:78.81944%; top:89.94300%;">.</div>
+
+      <!-- 바닥에서 5vw 위 추가 문단 -->
+      <div class="p-bottom">
+        <p class="para">
+          <span class="line">Our table is chilled and bruised. Fresh,</span><br>
+          <span class="line">textured, and conveniently packed with HFCs for the life of human-adapted ingredients.</span><br>
+          <span class="line">hilled, chilled, chilled, chilled, bruised, hot, hot, hot, hot Earth.</span><br><br>
+          <span class="line">Humans are punching the Earth.</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- 일반 문단 -->
+    <div class="text">
+      <h1>Earth's bruises</h1>
+      <p class="para">
+        <span class="line">A system aimed at maintaining fresnessthat manages temperature-sensitive products</span><br><br>
+        <span class="line">such as food products at appropriate temperatures</span><br>
+        <span class="line">throughout the entire production-consumption process.</span><br><br><br>
+        <span class="line">A logistics system that can provide product stability</span><br>
+      </p>
+    </div>
+  </section>
+  
+  <a href="./index.html" class="home-btn" target="_self">
+  <img src="./asset/P_홈_c.svg" alt="홈으로 이동" />
+</a>
+
+<!-- 배경 음악 -->
+  <audio id="bgm" src="./asset/BGM_E.mp3" autoplay loop></audio>
+
+  <script src="./js/script_E.js"></script>
+</body>
+</html>

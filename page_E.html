@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PUNCH · 콜드체인과 기후</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap" rel="stylesheet">
+
+  <!-- Compiled CSS from SCSS -->
+  <link rel="stylesheet" href="./style/page_E.css" />
+</head>
+<body>
+  <!-- 배경 블러 원 레이어는 JS에서 자동 생성됩니다 -->
+
+  <main class="container">
+    <!-- 헤더 -->
+    <header class="hero">
+      <h1>배달음식이 지구에 멍자국을 남기고 있다</h1>
+      <p>신선한 음식을 위한 시스템, 콜드체인이 지구를 뜨겁게 달군다</p>
+    </header>
+
+    <!-- 1. 지구 평균 지표 기온 상승 -->
+    <section class="section reveal" id="s1">
+      <div class="panel">
+        <h1>◯ 지구 평균 지표 기온 1.55℃ 상승</h1>
+        <p> 2024년 관측 기준, 지구의 평균 지표면 온도는 산업화 이전(1850–1900) 대비 약 1.55 °C 상승한 것으로 확인됩니다. 
+        <!-- <em>근거: climate.gov, 위키백과, Berkeley Earth</em></p> -->
+        <p>이는 국제사회가 합의한 임계선인 연간 1.5 °C 한계를 처음으로 초과한 사례로, 더 이상 눈감을 수 없는 지구 환경의 전환점이라고 이야기되고 있습니다.</p>
+        <p>앞으로 2025–2029년 사이 5년 평균도 1.5 °C를 초과할 확률은 약 70%, 최고 2 °C까지 상승할 가능성도 있다는 예측이 존재합니다. 
+          <!-- <em>근거: World Meteorological Organization</em></p> -->
+        <p>이러한 온난화 증가는 열파, 가뇨, 폭우 등 극한 기후 현상의 빈도와 강도 증가로 이어지며, 열파의 강도와 빈도는 온도 상승에 따라 비선형적으로 증가하게 됩니다.
+          <!-- <em>근거: 위키백과, Financial Times</em></p> -->
+        <!-- <p><strong>정리:</strong> 지구 평균 기온 상승은 현재 약 1.6 °C 수준이며, 더 심해질 가능성이 큽니다. 극한 기상 현상들은 더욱 빈번하고 강하게 나타납니다.</p> -->
+      </div>
+      <figure class="fig">
+        <svg viewBox="0 0 680 220" aria-labelledby="t1 d1">
+          <title id="t1">전지구 평균 지표기온 상승(0~2°C 스케일)</title>
+          <desc id="d1">1.5°C 임계선과 현재치 마커 포함</desc>
+          <g transform="translate(60,30)">
+            <line x1="0" y1="160" x2="560" y2="160" stroke="#ffffff" stroke-opacity=".35" stroke-width="2" />
+            <g fill="#ffffff" fill-opacity=".7" font-size="12" text-anchor="middle">
+              <g transform="translate(0,0)"><line y1="150" y2="170" stroke="#ffffff55"/><text y="190">0.0</text></g>
+              <g transform="translate(140,0)"><line y1="150" y2="170" stroke="#ffffff55"/><text y="190">0.5</text></g>
+              <g transform="translate(280,0)"><line y1="150" y2="170" stroke="#ffffff55"/><text y="190">1.0</text></g>
+              <g transform="translate(420,0)"><line y1="150" y2="170" stroke="#ffffff55"/><text y="190">1.5</text></g>
+              <g transform="translate(560,0)"><line y1="150" y2="170" stroke="#ffffff55"/><text y="190">2.0</text></g>
+            </g>
+            <line x1="420" y1="0" x2="420" y2="160" stroke="#ffffff" stroke-opacity=".7" stroke-dasharray="6 6" />
+            <text x="420" y="-8" fill="#ffffff" fill-opacity=".8" font-size="12" text-anchor="middle">1.5 °C 임계</text>
+            <g transform="translate(448,0)">
+              <line y1="0" y2="160" stroke="#ffffff" stroke-width="2"/>
+              <circle cy="160" r="6" fill="#ffffff"/>
+              <text y="-8" fill="#ffffff" font-size="14" text-anchor="middle">현재치 1.6 °C</text>
+            </g>
+          </g>
+        </svg>
+        <figcaption class="caption">※ 출처:  WMO</figcaption>
+      </figure>
+    </section>
+
+    <!-- 2. 콜드체인 시스템 정의·연관 -->
+    <section class="section reveal" id="s2">
+      <figure class="fig">
+        <svg viewBox="0 0 680 240" aria-labelledby="t2 d2">
+          <title id="t2">콜드체인 흐름</title>
+          <desc id="d2">생산→저장→운송→소매→소비</desc>
+          <defs>
+            <g id="snow"><path d="M0-10 L0 10 M-10 0 L10 0 M-7-7 L7 7 M-7 7 L7 -7" stroke="#fff" stroke-width="2" stroke-linecap="round"/></g>
+            <g id="thermo"><rect x="-4" y="-14" width="8" height="18" rx="4" fill="#fff"/><circle cy="10" r="10" fill="#fff"/></g>
+            <marker id="arr2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#ffffffcc"/></marker>
+          </defs>
+          <g font-size="13" fill="#fff" text-anchor="middle">
+            <g transform="translate(80,60)"><rect x="-70" y="-30" width="140" height="60" rx="10" fill="none" stroke="#ffffff55"/><text y="4">생산</text><use href="#snow" x="56" y="-16"/></g>
+            <g transform="translate(220,60)"><rect x="-70" y="-30" width="140" height="60" rx="10" fill="none" stroke="#ffffff55"/><text y="4">1차 저장</text><use href="#snow" x="56" y="-16"/></g>
+            <g transform="translate(360,60)"><rect x="-70" y="-30" width="140" height="60" rx="10" fill="none" stroke="#ffffff55"/><text y="4">운송</text><use href="#thermo" x="56" y="-12"/></g>
+            <g transform="translate(500,60)"><rect x="-70" y="-30" width="140" height="60" rx="10" fill="none" stroke="#ffffff55"/><text y="4">2차 저장/소매</text><use href="#snow" x="56" y="-16"/></g>
+            <g transform="translate(640,60)"><rect x="-70" y="-30" width="140" height="60" rx="10" fill="none" stroke="#ffffff55"/><text y="4">소비</text></g>
+          </g>
+          <g fill="none" stroke="#ffffffcc" stroke-width="2" marker-end="url(#arr2)">
+            <path d="M150,60 H190"/>
+            <path d="M290,60 H330"/>
+            <path d="M430,60 H470"/>
+            <path d="M570,60 H610"/>
+          </g>
+          <g font-size="12" fill="#ffffff99" text-anchor="start"><text x="20" y="210">전력소비 + 냉매 누출 → 온실가스 배출</text></g>
+        </svg>
+        <figcaption class="caption">정의: 온도 민감 물품의 생산~소비 전 과정에서 온도 유지</figcaption>
+      </figure>
+      <div class="panel">
+        <h1>◯ 콜드체인 시스템과 기후 변화</h1>
+        <p><strong>콜드체인(cold chain 시스템)</strong>이란 식품, 의약품 등 온도 민감 물품을 생산부터 소비까지 일정 온도로 유지하여 품질을 보존하는 냉장·유통 체계입니다.</p>
+        <p>이 시스템은 운송, 저장, 판매 전 구간에서 냉동·냉장 장비를 통해 온도에 민감한 물건들의 온도를 관리하는데, 관리 체계 속 냉매 사용, 냉동기 가동, 에너지 소비 등의 과정에서 온실가스가 발생합니다.</p>
+        <p>특히 냉매 누출이 직접적으로 많은 온실가스를 방출함으로써 기후 변화에 큰 악영향을 미치고 있습니다. 
+          <!-- <em>근거: Columbia Climate News, TURI</em></p> -->
+      </div>
+    </section>
+
+    <!-- 3. HFCs 의존 현황 -->
+    <section class="section reveal" id="s3">
+      <div class="panel">
+        <h1>◯ 콜드체인과 3세대 냉매</h1>
+        <p><strong>HVACR 시스템(냉난방·냉장 시스템)</strong>의 80% 이상이 <strong>3세대 냉매인 불소화 가스</strong>(F-gas, 특히 HFCs)를 사용하고 있습니다. 
+          <!-- <em>근거: TURI</em> -->
+        </p>
+        <p><strong>3세대 불소 냉매(HFCs)</strong>는 2세대 프레온 냉매의 오존층 파괴로 인한 대체제로 등장했지만, <strong>CO₂보다 수천 배 높은 지구온난화지수(GWP)</strong>를 지니기 때문에, 지구의 기후 변화에 큰 비중을 차지하고 있습니다(일부는 14,000배 이상). 
+          <!-- <em>근거: TURI</em></p> -->
+      </div>
+      <figure class="fig">
+        <svg viewBox="0 0 680 240" aria-labelledby="t3 d3">
+          <title id="t3">HFC 사용 비중(예시) &amp; GWP 비교</title>
+          <desc id="d3">좌: 파이(80% 예시), 우: CO₂=1 대비 HFC 높은 GWP</desc>
+          <g transform="translate(140,120)">
+            <circle r="80" fill="none" stroke="#ffffff33" stroke-width="2"/>
+            <path d="M0 0 L 0 -80 A 80 80 0 1 1 -76.1 26.7 Z" fill="#ffffff" fill-opacity=".9"/>
+            <text y="6" fill="#fff" font-size="18" font-weight="800" text-anchor="middle">80%<tspan fill="#ffffff99" font-size="12"> 예시</tspan></text>
+            <text y="28" fill="#ffffff99" font-size="12" text-anchor="middle">냉동·냉장 HFC 사용</text>
+          </g>
+          <g transform="translate(360,38)">
+            <text x="0" y="0" font-size="13" fill="#ffffffaa">GWP 비교(예시)</text>
+            <line x1="0" y1="16" x2="0" y2="170" stroke="#ffffff33"/>
+            <line x1="0" y1="170" x2="280" y2="170" stroke="#ffffff33"/>
+            <rect x="20" y="150" width="40" height="20" fill="#ffffff55"/>
+            <text x="40" y="190" text-anchor="middle" font-size="12" fill="#ffffff99">CO₂=1</text>
+            <rect x="100" y="30" width="40" height="140" fill="#ffffff"/>
+            <text x="120" y="190" text-anchor="middle" font-size="12" fill="#ffffff99">HFC<tspan x="120" dy="14" font-size="11">최대 수천배</tspan></text>
+          </g>
+        </svg>
+        <figcaption class="caption"> * IPCC AR6</figcaption>
+      </figure>
+    </section>
+
+    <!-- 4. 4세대 냉매 전환 어려움 -->
+    <section class="section reveal" id="s4">
+      <figure class="fig">
+        <svg viewBox="0 0 680 240" aria-labelledby="t4 d4">
+          <title id="t4">4세대 냉매 전환 고려요소</title>
+          <desc id="d4">환경성, 비용, 호환성, 공급망</desc>
+          <g font-size="13" text-anchor="start" fill="#fff">
+            <g transform="translate(20,30)"><rect width="300" height="80" rx="12" fill="none" stroke="#ffffff55"/><text x="16" y="28" font-weight="800">환경성</text><text x="16" y="54" fill="#ffffff99">낮은 GWP/오존 영향 ↓</text></g>
+            <g transform="translate(20,120)"><rect width="300" height="80" rx="12" fill="none" stroke="#ffffff55"/><text x="16" y="28" font-weight="800">비용</text><text x="16" y="54" fill="#ffffff99">장비 교체·냉매 단가·인증 비용 ↑</text></g>
+            <g transform="translate(340,30)"><rect width="300" height="80" rx="12" fill="none" stroke="#ffffff55"/><text x="16" y="28" font-weight="800">호환성</text><text x="16" y="54" fill="#ffffff99">개조 필요/가연성·안전 이슈</text></g>
+            <g transform="translate(340,120)"><rect width="300" height="80" rx="12" fill="none" stroke="#ffffff55"/><text x="16" y="28" font-weight="800">공급망</text><text x="16" y="54" fill="#ffffff99">냉매·부품 가용성/기술자 숙련도</text></g>
+          </g>
+        </svg>
+        <figcaption class="caption">기술·경제·안전·가용성 등의 이유로 인한 어려움 </figcaption>
+      </figure>
+      <div class="panel">
+        <h1>◯ 어렵기만 한 4세대 냉매로의 전환</h1>
+        <p>4세대 냉매는 GWP가 낮고 기후 변화에 거의 영향을 미치지 않지만, 기존 냉장냉매 시스템 장비와의 호환성 문제가 있을 뿐 아니라 비용이 상대적으로 높고 공급망도 제한적인 것이 현상황입니다.
+          <!-- <em>근거: 위키백과, PMC</em></p> -->
+        <p>한 예로, 자동차용으로는 HFO-1234yf 같은 저GWP 냉매가 도입된 바 있지만, 모든 산업 분야와 장비에 적용되기까지는 시간과 투자가 필요합니다. 
+          <!-- <em>근거: 위키백과</em></p> -->
+        <!-- <p><strong>정리:</strong> 4세대 냉매로의 전환은 환경적으로 바람직하나, 기술·경제·공급망 측면에서 즉각적 전환은 어렵습니다.</p> -->
+      </div>
+    </section>
+
+    <!-- 5. 전자상거래·배달 → 콜드체인 수요 증가 -->
+    <section class="section reveal" id="s5">
+      <div class="panel">
+        <h1>⑤ 경계해야 할 해외 배송·온라인 장보기·배달 서비스</h1>
+        <p>직접적 최신 통계는 충분하지 않지만, 전반적 물류 시장에서 냉장/냉동 운송 비중이 큰 식품 물류에서 HFC 냉매 의존이 매우 높습니다.</p>
+        <p>EPA(미국 환경청) 자료에 따르면, 2018년 기준 미국 내 HFC 사용의 약 75%가 냉장·에어컨 관련이며, 8%는 차량 냉장·냉동 운송에 사용되었습니다. <em>근거: epa.gov</em></p>
+        <p>온라인 장보기, 배달 음식 서비스 확대는 냉장 배송 수요를 증가시켜 HFC 기반 냉매 사용량이 늘어날 가능성이 큽니다. 그러나 정확한 비율과 온난화 영향 수치는 현재 명확히 확인되지 않습니다 → <strong>알 수 없습니다</strong>.</p>
+      </div>
+      <figure class="fig">
+        <svg viewBox="0 0 680 220" aria-labelledby="t5 d5">
+          <title id="t5">전자상거래 확대 → 콜드체인 수요 → 배출</title>
+          <desc id="d5">상자형 플로우와 화살표</desc>
+          <defs>
+            <g id="box"><rect x="-70" y="-28" width="140" height="56" rx="12" fill="none" stroke="#ffffff55"/></g>
+            <marker id="arr5" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#ffffffcc"/></marker>
+          </defs>
+          <g transform="translate(60,110)" font-size="13" text-anchor="middle" fill="#fff">
+            <g transform="translate(0,0)"><use href="#box"/><text y="5">온라인 주문 증가</text></g>
+            <g transform="translate(220,0)"><use href="#box"/><text y="-4">냉장·냉동 배송 증가</text><text y="16" fill="#ffffff99">온도 유지</text></g>
+            <g transform="translate(440,0)"><use href="#box"/><text y="-4">냉매 사용 증가</text><text y="16" fill="#ffffff99">전력 소비 동반</text></g>
+            <g transform="translate(660,0)"><use href="#box"/><text y="-4">온실가스 배출</text><text y="16" fill="#ffffff99">정량치 보강</text></g>
+          </g>
+          <g fill="none" stroke="#ffffffcc" stroke-width="2" marker-end="url(#arr5)">
+            <path d="M130,110 H180"/>
+            <path d="M350,110 H400"/>
+            <path d="M570,110 H620"/>
+          </g>
+        </svg>
+        <figcaption class="caption">정확한 영향 비율은 최신 통계로 대체</figcaption>
+      </figure>
+    </section>
+
+    <!-- 6. 지역 농산물·다회용기 상쇄 방향 -->
+    <section class="section reveal" id="s6">
+      <figure class="fig">
+        <svg viewBox="0 0 680 240" aria-labelledby="t6 d6">
+          <title id="t6">로컬·다회용기의 상쇄 방향</title>
+          <desc id="d6">운송거리↓, 포장재↓, 냉매사용↓ → 환경 영향 완화</desc>
+          <defs><g id="down"><path d="M0 0 V60 M-8 44 L0 60 L8 44" fill="#fff" stroke="#fff"/></g></defs>
+          <g transform="translate(60,40)" font-size="13" text-anchor="middle" fill="#fff">
+            <g transform="translate(80,0)"><circle r="36" fill="none" stroke="#ffffff55"/><text y="4">운송거리</text><g transform="translate(0,50)"><use href="#down"/></g></g>
+            <g transform="translate(240,0)"><circle r="36" fill="none" stroke="#ffffff55"/><text y="4">포장재</text><g transform="translate(0,50)"><use href="#down"/></g></g>
+            <g transform="translate(400,0)"><circle r="36" fill="none" stroke="#ffffff55"/><text y="4">냉매 사용</text><g transform="translate(0,50)"><use href="#down"/></g></g>
+            <g transform="translate(560,24)"><circle r="44" fill="none" stroke="#ffffff66"/><text y="4" font-size="12" fill="#ffffffcc">환경 영향 완화</text></g>
+          </g>
+        </svg>
+        <figcaption class="caption">정량치는 지역·품목별로 상이 → 현장 자료로 보강</figcaption>
+      </figure>
+      <div class="panel">
+        <h1>◯ 지역 농산물 소비와 다회용기 활용의 효과</h1>
+        <p><strong>운송 거리 감소:</strong> 지역 농산물 소비 시 운송 거리와 기간이 줄어, 냉장·냉동 유지에 드는 에너지와 냉매 사용 절감.</p>
+        <p><strong>포장재 절감:</strong> 다회용기 사용은 일회용 과포장 감소로 자원 소비 및 온실가스 배출 감소.</p>
+        <p><strong>신선도 유지 효율 증가:</strong> 근거리 유통은 수송 온도 유지 부담 감소, 즉 냉매 사용량 감소 효과로 이어질 수 있음.</p>
+        <p><strong>정량 데이터:</strong> 구체적 정량적 데이터는 확인되지 않으므로 <strong>알 수 없습니다</strong>. 다만 일반적으로 평가되는 상쇄 방향은 위와 같습니다. <strong>추측입니다</strong>.</p>
+      </div>
+    </section>
+
+    <!-- 7. 마무리 -->
+    <section class="section reveal" id="s7">
+      <div class="panel">
+        <h1>◯ 앞으로의 지구</h1>
+        <p>지구는 산업화 이후 빠르게 온난화가 진행되어, 2024년에는 지구 평균 지표 기온이 1.6 °C 상승하면서 처음으로 1.5 °C를 넘어섰습니다. 이러한 추세는 앞으로도 지속될 것으로 예상됩니다.</p>
+      <div class="panel">
+        <p>콜드체인 시스템—온도 민감 제품을 유지하는 냉장유통 체계—은 냉매 누출과 에너지 소비로 인해 직접적으로 기후 변화에 영향을 미칩니다. 특히 3세대 HFC 냉매의 사용 비중이 매우 높으며, 이들은 이산화탄소보다 훨씬 강력한 온실가스입니다.</p>
+        <p>4세대 냉매로의 전환은 장기적으로 필요하지만, 기술 호환성, 비용, 공급망 제한 등의 이유로 쉽지 않습니다.</p>
+        <p>온라인 장보기 및 배달 서비스의 확대는 콜드체인 수요를 증가시키고, 하절기에는 특히 냉매 사용을 더욱 부추길 수 있습니다. 다만 구체적인 통계는 현재 부족합니다.</p>
+        <p>이러한 환경 영향은 ‘지역 농산물 소비’와 ‘다회용기 활용’을 통해 부분적으로 상쇄될 수 있습니다. 운송 거리와 냉장 유지 부담이 줄고, 포장 폐기물도 감소합니다. 다만, 실질적인 상쇄 효과를 정량적으로 제시할 만큼의 자료는 현재 확인되지 않았습니다.</p>
+      </div>
+      </div>
+      <figure class="fig">
+        <svg viewBox="0 0 680 220" aria-labelledby="t7 d7">
+          <title id="t7">배출 요인 vs 대안 실천</title>
+          <desc id="d7">저울 메타포</desc>
+          <g transform="translate(340,160)">
+            <rect x="-12" y="-60" width="24" height="60" rx="6" fill="#ffffff55"/>
+            <rect x="-60" y="-64" width="120" height="8" rx="4" fill="#ffffffaa"/>
+          </g>
+          <g transform="translate(220,140)" fill="#fff">
+            <ellipse cx="0" cy="0" rx="90" ry="14" fill="#ffffff22"/>
+            <rect x="-70" y="-36" width="140" height="40" rx="10" fill="none" stroke="#ffffff77"/>
+            <text y="-12" font-size="13" text-anchor="middle">냉매·운송·에너지</text>
+            <text y="8" font-size="11" fill="#ffffff99" text-anchor="middle">배출 요인</text>
+          </g>
+          <g transform="translate(460,120)" fill="#fff">
+            <ellipse cx="0" cy="0" rx="90" ry="14" fill="#ffffff22"/>
+            <rect x="-70" y="-36" width="140" height="40" rx="10" fill="none" stroke="#ffffff77"/>
+            <text y="-12" font-size="13" text-anchor="middle">로컬·다회용·효율</text>
+            <text y="8" font-size="11" fill="#ffffff99" text-anchor="middle">대안 실천</text>
+          </g>
+          <g stroke="#ffffffaa" stroke-width="3"><line x1="200" y1="138" x2="480" y2="118"/></g>
+        </svg>
+        <figcaption class="caption">균형의 방향: 배출 요인 감소 + 대안 실천 확대</figcaption>
+      </figure>
+    </section>
+  </main>
+
+
+<a href="./index.html" class="home-btn" target="_self">
+  <img src="./asset/P_홈_c.svg" alt="홈으로 이동" />
+</a>
+
+
+  <!-- 스크롤 리빌 + 배경 블러 원 생성/이동 -->
+  <script src="./js/page_E.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PUNCH(T)</title>
+  <link rel="stylesheet" href="./style/page_T1.css" />
+  <link rel="stylesheet" href="https://use.typekit.net/hps5wsx.css">
+  <style>
+    html, body {
+      overflow: hidden; /* 스크롤 막기 */
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <!-- 음식 선택 메뉴 그리드 (4x2) -->
+    <section class="menu">
+      <ul class="menu-grid" aria-label="메뉴 선택">
+        <li><img data-id="dosirak1" src="./asset/도시락.png"   alt="도시락" /></li>
+        <li><img data-id="dosirak2" src="./asset/햄버거.png"  alt="햄버거" /></li>
+        <li><img data-id="tteok"    src="./asset/떡볶이.png"   alt="떡볶이" /></li>
+        <li><img data-id="pizza"    src="./asset/피자.png"     alt="피자" /></li>
+        <li><img data-id="salad"    src="./asset/샐러드.png"   alt="샐러드" /></li>
+        <li><img data-id="jjajang"  src="./asset/짜장면.png"   alt="짜장면" /></li>
+        <li><img data-id="chicken"  src="./asset/치킨.png"     alt="치킨" /></li>
+        <li><img data-id="cake"     src="./asset/케이크.png"   alt="케이크" /></li>
+      </ul>
+    </section>
+
+    <!-- 회색 바구니: 4개 슬롯 -->
+    <section class="bin" aria-label="담긴 메뉴 영역">
+      <div class="slot" data-slot="0" aria-label="슬롯 1"></div>
+      <div class="slot" data-slot="1" aria-label="슬롯 2"></div>
+      <div class="slot" data-slot="2" aria-label="슬롯 3"></div>
+      <div class="slot" data-slot="3" aria-label="슬롯 4"></div>
+    </section>
+
+    <!-- 주문 버튼 이미지 -->
+    <div class="order-area">
+      <img class="order-btn-img" src="./asset/주문하기.svg" alt="주문하기 버튼" role="button" tabindex="0" />
+    </div>
+  </main>
+
+  <!-- 로딩 비디오 -->
+  <video id="loading" playsinline muted preload="auto" class="loading-video" src="./asset/로딩.mp4"></video>
+
+  <!-- 초과 담기 팝업 -->
+  <div class="cap-popup" hidden>
+    <div class="cap-card">
+      <p>더 이상 담을 수 없습니다.</p>
+    </div>
+  </div>
+
+  <!-- 영수증 -->
+  <section class="receipt moveup" aria-live="polite" aria-hidden="true">
+    <header class="rcp-head">
+      <p><br>PUNCH 주문</p>
+      <h2>◯  주문내역  ◯ <br><br><br><br>----------------------------------------------------------------------------- </h2>
+    </header>
+    <div class="rcp-body">
+      <table class="rcp-table">
+        <thead>
+          <tr>
+            <th>메뉴명</th>
+            <th>수량</th>
+            <th>HFC지수</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- JS가 채움 -->
+        </tbody>
+        
+      </table>
+      
+      <div class="gwp">
+        <div class="label">GWP지수</div>
+        <div class="value">0</div>
+      </div>
+      <div class="gwp-msg">
+        <span class="message">지구를 위해 조금만 더 노력해요</span>
+      </div>
+    </div>
+  </section>
+
+<a href="./index.html" class="home-btn" target="_self">
+  <img src="./asset/P_홈_c.svg" alt="홈으로 이동" />
+</a>
+
+<a href="javascript:void(0);" class="help-btn" id="help-btn">
+  <img src="./asset/Q-holder.svg" alt="도움말 보기" />
+</a>
+
+<!-- 도움말 오버레이 -->
+<div id="help-overlay">
+  <div class="help-content">
+    <h1>Check your GWP receipt</h1>
+    <p>
+      당신의 지구온난화 영수증을 확인하세요.<br>
+      메뉴를 담으면, 메뉴를 배달 주문하였을 때 평균적으로 발생하는<br>
+      냉매 유출 정도를 대략적으로 계산하여 지구온난화 지수를 측정합니다.<br>
+      페이지를 새로고침하면 여러 번 다시 측정할 수 있습니다.<br><br>
+      (*주문 시 거리 및 유통수단 등의 변수로 인해 정확한 추정치를 계산할 수 없으므로<br>대략적인 수치로서 받아들여 주시기 바랍니다.)
+    </p>
+  </div>
+</div>
+
+<audio id="bgm" src="./asset/BGM_T.mp3" autoplay loop></audio>
+
+
+  <script src="./js/page_T1.js"></script>
+</body>
+</html>

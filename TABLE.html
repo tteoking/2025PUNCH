@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PUNCH</title>
+  <link rel="stylesheet" href="./style/style_T.css" />
+</head>
+<body>
+
+  <a href="./index.html" class="home-btn" target="_self">
+  <img src="./asset/P_홈_c.svg" alt="홈으로 이동" />
+</a>
+
+<a href="javascript:void(0);" class="help-btn" id="help-btn">
+  <img src="./asset/Q-holder.svg" alt="도움말 보기" />
+</a>
+
+<!-- 도움말 오버레이 -->
+<div id="help-overlay">
+  <div class="help-content">
+    <h1>PUNCH On My Table</h1>
+    <p>
+      접시 위의 알파벳을 클릭해 보세요.<br>
+      우리 식품과 관련된 다양한 영상을 시청하실 수 있습니다.<br>
+      다음 페이지로 이동하기 위해서는 화면 오른쪽 하단의 'E'를 찾아 클릭하세요.<br>
+      
+    </p>
+  </div>
+</div>
+
+  <!-- 스크롤 뷰포트 -->
+  <div class="viewport">
+    <!-- 스크롤 가능한 컨테이너(네이티브 스크롤 숨김) -->
+    <div class="scroller">
+      <!-- 스케일된 크기를 차지하는 외곽 박스 -->
+      <div class="scene-outer">
+        <!-- 실제 씬(내용물은 원본 크기, 내부에서 scale 적용) -->
+        <div class="scene">
+          <section class="background layer" aria-hidden="true"></section>
+          <div class="grain layer" aria-hidden="true"></div>
+          <div class="pattern-grid layer" aria-label="mask-grid" role="grid"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 팝업 오버레이(씬 스케일/스크롤의 영향 없음) -->
+  <div class="popup hidden" role="dialog" aria-modal="true">
+    <div class="popup-content">
+      <video
+        id="popupVideo"
+        playsinline
+        webkit-playsinline
+        preload="auto"
+        disablepictureinpicture
+        controlslist="nodownload noplaybackrate noremoteplayback nofullscreen"
+        oncontextmenu="return false;"
+      ></video>
+    </div>
+  </div>
+
+
+<audio id="bgm" src="./asset/BGM_T.mp3" autoplay loop></audio>
+
+  <script src="./js/script_T.js"></script>
+</body>
+</html>

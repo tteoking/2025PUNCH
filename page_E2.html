@@ -1,0 +1,42 @@
+<!-- page_E0.html -->
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HFC 냉매</title>
+  <link rel="stylesheet" href="./style/page_E2.css" />
+</head>
+<body>
+  <section class="background">
+    <!-- 배경: E1_blur.svg (height:110vh, width:auto, pointer-events:none) -->
+    <img src="./asset/E1_blur.svg" alt="" class="bg-blur" aria-hidden="true" />
+
+    <div class="hfc-button">
+      <!-- SVG 이미지를 클릭하면 page_E1.html로 이동 -->
+      <a href="./page_E1.html" class="hfc-link" target="_self" aria-label="HFC 상세로 이동">
+        <img src="./asset/HCF냉매_edit.svg" alt="HFC냉매" />
+      </a>
+    </div>
+  </section>
+
+  <!-- 원 주상 hover 점들 -->
+  <div class="dot-container" aria-hidden="true"></div>
+
+  <!-- 메모 팝업(항상 최상단) -->
+  <div id="memo-popup" class="memo-popup" role="dialog" aria-modal="false">
+    <h3></h3>
+    <p></p>
+  </div>
+
+  <!-- 홈 버튼 -->
+  <a href="./index.html" class="home-btn" target="_self" aria-label="홈으로 이동">
+    <img src="./asset/P_홈_c.svg" alt="홈으로 이동" />
+  </a>
+
+<audio id="bgm" src="./asset/BGM_E.mp3" autoplay loop></audio>
+
+  <!-- 본 파일의 스크립트 -->
+  <script src="./js/page_E2.js"></script>
+</body>
+</html>
